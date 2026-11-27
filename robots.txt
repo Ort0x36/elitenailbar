@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://elitenailbar.vercel.app/sitemap.xml
